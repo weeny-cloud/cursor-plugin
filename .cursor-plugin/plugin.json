@@ -1,0 +1,19 @@
+{
+  "name": "weeny-cloud",
+  "version": "1.0.0",
+  "description": "Build and host apps on your own persistent Linux server through Weeny Cloud MCP. Start free, with no card required.",
+  "author": {
+    "name": "Weeny Cloud"
+  },
+  "homepage": "https://weeny.cloud/connect",
+  "keywords": [
+    "mcp",
+    "hosting",
+    "deployment",
+    "apps",
+    "linux"
+  ],
+  "logo": "logo.svg",
+  "repository": "https://github.com/weeny-cloud/cursor-plugin",
+  "license": "MIT"
+}
